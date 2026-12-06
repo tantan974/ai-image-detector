@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+data/
+checkpoints/
+weights/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+.env
+# keep small result files (csv/json/png) in results/
+features/
+cache/
+*.npy
+*.npz
+CLAUDE.md
+PROGRESS.md
+*.log

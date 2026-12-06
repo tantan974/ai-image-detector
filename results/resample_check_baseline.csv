@@ -1,0 +1,17 @@
+detector,images,condition,n,pct_called_fake,mean_p_fake
+clip,fake (sd15),none,200,100.0,0.941
+clip,fake (sd15),jpeg90,200,82.5,0.635
+clip,fake (sd15),resample480,200,84.0,0.678
+clip,fake (sd15),jpeg90+resample480,200,54.0,0.523
+clip,real,none,200,0.5,0.056
+clip,real,jpeg90,200,3.5,0.15
+clip,real,resample480,200,1.0,0.071
+clip,real,jpeg90+resample480,200,3.5,0.169
+resnet,fake (sd15),none,200,100.0,0.993
+resnet,fake (sd15),jpeg90,200,95.5,0.924
+resnet,fake (sd15),resample480,200,95.5,0.922
+resnet,fake (sd15),jpeg90+resample480,200,90.5,0.815
+resnet,real,none,200,1.5,0.024
+resnet,real,jpeg90,200,2.0,0.048
+resnet,real,resample480,200,0.5,0.011
+resnet,real,jpeg90+resample480,200,0.5,0.026

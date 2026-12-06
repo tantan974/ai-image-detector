@@ -1,0 +1,37 @@
+{
+ "tag": "baseline",
+ "augment": false,
+ "model": "openai/clip-vit-large-patch14",
+ "data_dir": "ai_image_detector_data",
+ "best_C": 0.001,
+ "val_auc_per_C": {
+  "0.001": 1.0,
+  "0.01": 1.0,
+  "0.1": 1.0,
+  "1.0": 1.0,
+  "10.0": 1.0
+ },
+ "metrics": [
+  {
+   "set": "in_dist",
+   "acc": 0.997,
+   "auc": 1.0,
+   "ap": 1.0,
+   "n": 986
+  },
+  {
+   "set": "unseen_sd_turbo",
+   "acc": 0.9889,
+   "auc": 0.9998,
+   "ap": 0.9998,
+   "n": 993
+  },
+  {
+   "set": "unseen_sdxl_turbo",
+   "acc": 0.997,
+   "auc": 1.0,
+   "ap": 1.0,
+   "n": 993
+  }
+ ]
+}

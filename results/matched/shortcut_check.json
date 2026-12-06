@@ -1,0 +1,61 @@
+{
+ "passed": false,
+ "max_acc": 0.55,
+ "table": [
+  {
+   "features": "file_size",
+   "model": "logreg",
+   "acc": 0.6379,
+   "acc_lo": 0.6079,
+   "auc": 0.6982,
+   "n_test": 986
+  },
+  {
+   "features": "file_size",
+   "model": "tree(depth3)",
+   "acc": 0.6339,
+   "acc_lo": 0.6038,
+   "auc": 0.6834,
+   "n_test": 986
+  },
+  {
+   "features": "colour_stats",
+   "model": "logreg",
+   "acc": 0.5933,
+   "acc_lo": 0.5626,
+   "auc": 0.6189,
+   "n_test": 986
+  },
+  {
+   "features": "colour_stats",
+   "model": "tree(depth3)",
+   "acc": 0.6116,
+   "acc_lo": 0.5811,
+   "auc": 0.6648,
+   "n_test": 986
+  },
+  {
+   "features": "both",
+   "model": "logreg",
+   "acc": 0.6836,
+   "acc_lo": 0.6545,
+   "auc": 0.7498,
+   "n_test": 986
+  },
+  {
+   "features": "both",
+   "model": "tree(depth3)",
+   "acc": 0.6886,
+   "acc_lo": 0.6597,
+   "auc": 0.7205,
+   "n_test": 986
+  }
+ ],
+ "mean_size_kb": {
+  "real": 434.0,
+  "sd15": 368.6,
+  "unseen_sd_turbo": 370.9,
+  "unseen_sdxl_turbo": 317.8
+ },
+ "data_dir_used": "ai_image_detector_data_matched"
+}

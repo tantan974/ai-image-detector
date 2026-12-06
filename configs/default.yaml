@@ -1,0 +1,24 @@
+seed: 0
+data:
+  dir: data                 # folder with manifest.csv, unseen_manifest.csv, real/, fake_sd15/, unseen_*/ (see PROGRESS.md)
+  splits: {train: 0.7, val: 0.1, test: 0.2}   # fractions of CAPTIONS (image_id), so a real image and its matching fake never straddle splits
+  crop: 224                 # models see 224x224 crops of the 512 images (no resizing: resizing would blur away generator traces)
+shortcut:
+  max_acc: 0.55             # a metadata-only classifier above this means the dataset leaks the label
+resnet:
+  epochs: 5
+  batch_size: 32
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  num_workers: 4
+  pretrained: true          # torchvision ResNet-50 ImageNet weights (BSD-3)
+clip:
+  model_id: openai/clip-vit-large-patch14   # MIT licence
+  batch_size: 64
+  num_workers: 4
+  Cs: [0.001, 0.01, 0.1, 1.0, 10.0]          # inverse L2 strength for logistic regression; chosen on validation AUC
+augment:                    # training-time random degradations (Wang et al. 2020 style), each applied independently
+  p: 0.5
+  jpeg_q: [50, 95]
+  blur_radius: [0.0, 2.0]
+  scale: [0.5, 1.0]
